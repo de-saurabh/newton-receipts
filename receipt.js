@@ -49,8 +49,8 @@ const receipt = async (res) => {
         // res.set('Content-Type', 'application/pdf')
         // res.status(201).send(Buffer.from(buffer, "binary"))
 
-        const domain = 'https://finschoolb.dev.newtonclassroom.com'
-        const token = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJyb2xlIjoiYWRtaXNzaW9uT2ZmaWNlciIsImVtYWlsIjoicHJvLmFkbUBnZWR1LmRlbW8uc3VycmVhbC5jb21wYW55Iiwic2Nob29sSWQiOjE3LCJzY2hvb2xDb2RlIjoiZmluc2Nob29sYiIsImlhdCI6MTY3NjI4Njk0Mn0.5ZAzo7p7jnrxSHzDawub5tcmBC4waExoJLhXueM8wDo'
+        const domain = process.env.RECEIPT_BASE_URL
+        const token = process.env.RECEIPT_AUTH_TOKEN
 
         // let browser = await puppeteer.launch();
 
